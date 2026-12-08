@@ -4,6 +4,8 @@
 Implemented NexHen payload.bin as no one else has updated yet, upto 14.02 ps4 Credits: https://github.com/ItsJokerZz/nexHEN
 ---------------------------------------------------------------------------------
 
+Have tested myself on 13.52 pro, loaded instantly
+
 Updated userland to use newer JSC bugs.
 
 | Console | Supported firmwares |
