@@ -1,8 +1,11 @@
-# wobkot
+# wobnex
+
+09/12/26 - removed jailbroken notify from kernel.js + updated payload no nexhen v1.05
+-----------------------------------------
 
 
 Implemented NexHen payload.bin as no one else has updated yet, upto 14.02 ps4 Credits: https://github.com/ItsJokerZz/nexHEN
----------------------------------------------------------------------------------
+
 
 Have tested myself on 13.52 pro, loaded instantly
 
