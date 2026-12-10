@@ -1,10 +1,10 @@
 # wobkot
 
 
-Implemented NexHen payload.bin as no one else has updated yet, upto 14.02 ps4 Credits: https://github.com/ItsJokerZz/nexHEN
+Implemented NexHen payload.bin v1.0.5 as no one else has updated yet, upto 14.02 ps4 Credits: https://github.com/ItsJokerZz/nexHEN
 ---------------------------------------------------------------------------------
 
-Have tested myself on 13.52 pro, loaded instantly
+Have tested myself on 13.52 slim, loaded instantly
 
 Updated userland to use newer JSC bugs.
 
